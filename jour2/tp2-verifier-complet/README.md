@@ -1,8 +1,17 @@
 # Jour 2 · TP 2 · Enrichir /verifier (25 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 `helpdesk/.claude/skills/verifier/SKILL.md` : le skill de lundi, quatre étapes. Le script `helpdesk/scripts/couverture.mjs` est fourni.
+
+### Sur votre projet
+
+- **AutoTest** : enrichissez le `/verifier` écrit lundi pour le service d'agents. Le guide : [`alpha3i/jour1/module4-tp4-skill/autotest/verifier/SKILL.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour1/module4-tp4-skill/autotest/verifier/SKILL.md).
+- **Analyse d'écarts** : votre prompt du TP 1 devient un skill : `/analyse-ecarts <dossier du besoin>`.
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

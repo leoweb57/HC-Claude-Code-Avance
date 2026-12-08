@@ -1,9 +1,18 @@
 # Jour 2 · TP 1 · Réécrire un prompt de revue (30 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 - `prompt-de-depart.md` : un prompt de revue vague, crié, sans format de sortie.
 - `changement.patch` : le changement à relire. Depuis la racine du dépôt : `git apply jour2/tp1-prompts/changement.patch`.
+
+### Sur votre projet
+
+- **Analyse d'écarts** : réécrivez le prompt qui passe du besoin d'un client au paramétrage. Le guide : [`alpha3i/jour2/module1-tp1-prompts/analyse-ecarts.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour2/module1-tp1-prompts/analyse-ecarts.md).
+- **Cahier des charges** : le prompt qui part d'une demande (l'issue #5015, sans nom de client).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

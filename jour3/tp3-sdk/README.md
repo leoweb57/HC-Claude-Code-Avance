@@ -1,6 +1,8 @@
 # Jour 3 · TP 3 · Le relecteur, hors du terminal (20 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 `relecteur.ts` et `relecteur.py` : le même script dans les deux langages. Il relit le diff d'un projet avec les consignes de `REVIEW.md`, par l'Agent SDK. Il faut une clé API :
 
@@ -12,6 +14,12 @@ pip install claude-agent-sdk         # Python
 ```
 
 Attention : tant que `ANTHROPIC_API_KEY` est définie dans un terminal, Claude Code lancé depuis ce terminal facture cette clé, pas votre abonnement.
+
+### Sur votre projet
+
+- **Sans pilotage** : un portage lancé par une commande, ou la pré-analyse des issues la nuit. Le guide : [`alpha3i/jour3/module3-tp3-sdk/sans-pilotage.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour3/module3-tp3-sdk/sans-pilotage.md).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

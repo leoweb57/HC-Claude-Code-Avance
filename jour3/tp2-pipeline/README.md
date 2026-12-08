@@ -1,12 +1,21 @@
 # Jour 3 · TP 2 · Un pipeline piloté par une condition de fin (45 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 - `depart/.claude/` : quatre agents presque complets (`regles`, `dev`, `testeur`, `relecteur`), deux trous par fichier. Un skill `/livrer` avec trois passages à compléter. Un skill de fond `conventions-tests`.
 - Le ticket : `helpdesk/tickets/482.md` (rouvrir un ticket clos).
 - Le script de la porte : `helpdesk/scripts/couverture.mjs`.
 
 Copiez `depart/.claude/` dans `helpdesk/.claude/` (l'agent `relecteur` de lundi est remplacé par sa version du pipeline). Partez d'un dépôt propre, sur une branche.
+
+### Sur votre projet
+
+- **Le portage du modèle horaire** : le pipeline avec `comparer.mjs` comme porte. Le guide : [`alpha3i/jour3/module2-tp2-pipeline/portage-modele-horaire.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour3/module2-tp2-pipeline/portage-modele-horaire.md).
+- **Le ticket #5589** : ce qu'il faut régler avant de le lancer dans le pipeline. Le guide : [`alpha3i/jour3/module2-tp2-pipeline/ticket-5589-avant-de-lancer.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour3/module2-tp2-pipeline/ticket-5589-avant-de-lancer.md).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

@@ -1,6 +1,8 @@
 # Jour 2 · TP 5 · Un serveur MCP, son jeton, dans le plugin (45 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 - `serveur/` : un serveur MCP pour l'API HelpDesk, écrit avec le SDK officiel. Quatre outils : `lister_tickets`, `lire_ticket`, `creer_ticket`, `supprimer_ticket`. `serveur/dist/index.mjs` est la version en un seul fichier, sans dépendance à installer.
 - HelpDesk, lancé avec un jeton, dans un terminal à part :
@@ -10,6 +12,12 @@ cd helpdesk
 HELPDESK_TOKEN=jeton-de-formation npm run dev
 # PowerShell : $env:HELPDESK_TOKEN="jeton-de-formation"; npm run dev
 ```
+
+### Sur votre projet
+
+- **La requête lente de myScore** : un hook qui tient les règles de l'énoncé sur `sqlcmd`, et la base de démonstration. Le guide : [`alpha3i/jour2/module4-tp5-mcp/requete-lente/`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour2/module4-tp5-mcp/requete-lente/).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

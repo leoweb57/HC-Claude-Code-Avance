@@ -1,6 +1,8 @@
 # Jour 3 · TP 1 · Trois réglages, une tâche (30 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 Trois groupes, la même tâche, le même point de départ : le ticket `helpdesk/tickets/481.md` (refactoriser le calcul des pénalités).
 
@@ -9,6 +11,12 @@ Trois groupes, la même tâche, le même point de départ : le ticket `helpdesk/
 | A | Sonnet | `/model sonnet` |
 | B | Sonnet, advisor Opus | `/model sonnet` puis `/advisor opus` |
 | C | Opus | `/model opus` |
+
+### Sur votre projet
+
+- **Une tâche déjà faite à la main** : par exemple le portage d'une fonction de `UFonctionsPures.pas`, ou l'analyse d'une issue : vous savez juger le résultat.
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

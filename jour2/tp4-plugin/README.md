@@ -1,8 +1,16 @@
 # Jour 2 · TP 4 · Le plugin de l'équipe (45 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 `helpdesk/.claude/` contient un skill, un sous-agent, des hooks et leurs scripts. Ils ne servent qu'à ceux qui ont cloné ce dépôt.
+
+### Sur votre projet
+
+- **Le plugin de l'équipe** : une skill de portage, deux hooks, publiés sur votre GitLab et installés sur un poste neuf. Le guide : [`alpha3i/jour2/module3-tp4-plugin/plugin-equipe.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour2/module3-tp4-plugin/plugin-equipe.md).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

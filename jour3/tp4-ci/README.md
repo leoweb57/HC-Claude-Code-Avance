@@ -1,11 +1,19 @@
 # Jour 3 · TP 4 · La revue automatique, dans le pipeline (35 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 - `REVIEW.md` : les consignes de revue. À commiter à la racine du dépôt, sur la branche principale.
 - `exemple/gitlab-ci.yml` : le job pour GitLab CI.
 - `exemple/revue-claude.yml` : le même job en syntaxe GitHub Actions, que Gitea et Forgejo Actions reprennent.
 - `mr-piegee.md` : la description d'une merge request qui contient une consigne.
+
+### Sur votre projet
+
+- **AutoTest** : la chaîne minimale de vérification, et le renvoi vers le job GitLab. Le guide : [`alpha3i/jour3/module4-tp4-ci/`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour3/module4-tp4-ci/).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 

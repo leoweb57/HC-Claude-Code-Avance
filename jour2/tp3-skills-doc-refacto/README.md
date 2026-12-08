@@ -1,5 +1,18 @@
 # Jour 2 · TP 3 · Un skill de documentation ou de refactorisation (25 min)
 
+## Point de départ : au choix
+
+### Sur HelpDesk
+
+Voir « Pour essayer sur HelpDesk », plus bas.
+
+### Sur votre projet
+
+- **Cas de test** : un skill qui écrit un cas par critère d'acceptation d'un ticket. Le guide : [`alpha3i/jour2/module2-tp3-skills/cas-de-test/SKILL.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour2/module2-tp3-skills/cas-de-test/SKILL.md).
+- **Cahier des charges, spécifique ERP** : un skill qui part d'une demande, ou de votre gabarit de spécifique. Le guide : [`alpha3i/jour2/module2-tp3-skills/`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour2/module2-tp3-skills/).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
+
 ## À faire
 
 1. **Choisir.** `/documenter`, `/refactorer`, ou la tâche répétitive de votre équipe.

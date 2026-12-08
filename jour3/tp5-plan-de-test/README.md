@@ -1,10 +1,18 @@
 # Jour 3 · TP 5 · Le plan de test en artefact (15 min)
 
-## Point de départ
+## Point de départ : au choix
+
+### Sur HelpDesk
 
 Le ticket 482 est passé par le pipeline du TP 2 : `docs/pipeline/482/` contient la spec, le rapport de tests et la revue.
 
 Il faut être connecté par `/login` avec un compte claude.ai (pas par une clé API). Pas d'artefact chez vous ? Faites le même plan en Markdown : voir `exemple/`.
+
+### Sur votre projet
+
+- **Le ticket #5589** : son plan de test, en artefact ou en Markdown. Le guide : [`alpha3i/jour3/module4-tp5-plan-de-test/ticket-5589-plan-de-test.md`](https://github.com/leoweb57/hc-claude-code/tree/main/alpha3i/jour3/module4-tp5-plan-de-test/ticket-5589-plan-de-test.md).
+
+Votre code reste dans votre dépôt d'exercices : il n'est pas dans ce dépôt public.
 
 ## À faire
 
